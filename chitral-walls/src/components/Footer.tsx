@@ -32,7 +32,7 @@ const Footer: React.FC = () => {
               <h4>Contact</h4>
               <ul>
                 <li><a href="tel:+923400178565">+923400178565</a></li>
-                <li><a href="mailto:info@chitralwalls.com">info@chitralwalls.com</a></li>
+                <li><a href="mailto:chitralwalls1@gmail.com">chitralwalls1@gmail.com</a></li>
                 <li><a href="#hero">Chitral, KPK, Pakistan</a></li>
               </ul>
             </div>
