@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from 'react';
+import logo from '../assets/logo.svg';
 
 const Navbar: React.FC = () => {
   const [scrolled, setScrolled] = useState(false);
@@ -25,7 +26,10 @@ const Navbar: React.FC = () => {
     <>
       <nav className={`navbar ${scrolled ? 'scrolled' : ''}`}>
         <div className="navbar-inner">
-          <a href="/" className="navbar-brand">CHITRAL WALLS</a>
+          <a href="/" className="navbar-brand" style={{ display: 'flex', alignItems: 'center' }}>
+            <img src={logo} alt="Chitral Walls Logo" style={{ height: '32px', marginRight: '10px' }} />
+            CHITRAL WALLS
+          </a>
 
           <ul className="navbar-links">
             <li><a href="#projects" onClick={(e) => handleNavClick(e, 'projects')}>Projects</a></li>

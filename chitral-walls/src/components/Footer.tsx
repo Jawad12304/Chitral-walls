@@ -1,4 +1,5 @@
 import React from 'react';
+import logo from '../assets/logo.svg';
 
 const Footer: React.FC = () => {
   return (
@@ -6,7 +7,10 @@ const Footer: React.FC = () => {
       <div className="footer-inner">
         <div className="footer-top">
           <div className="footer-brand">
-            <h3>CHITRAL WALLS</h3>
+            <h3 style={{ display: 'flex', alignItems: 'center' }}>
+              <img src={logo} alt="Chitral Walls Logo" style={{ height: '32px', marginRight: '10px', filter: 'brightness(0) invert(1)' }} />
+              CHITRAL WALLS
+            </h3>
             <p>
               Premium wall coverings, murals &amp; interior graphics.
               Transforming spaces across Chitral and beyond.
@@ -27,7 +31,7 @@ const Footer: React.FC = () => {
             <div className="footer-nav-col">
               <h4>Contact</h4>
               <ul>
-                <li><a href="tel:+923001234567">+92 300 1234567</a></li>
+                <li><a href="tel:+923400178565">+923400178565</a></li>
                 <li><a href="mailto:info@chitralwalls.com">info@chitralwalls.com</a></li>
                 <li><a href="#hero">Chitral, KPK, Pakistan</a></li>
               </ul>
@@ -40,7 +44,7 @@ const Footer: React.FC = () => {
           <div className="footer-social">
             <a href="https://facebook.com" target="_blank" rel="noopener noreferrer">Facebook</a>
             <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a>
-            <a href="https://wa.me/923001234567" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+            <a href="https://wa.me/923400178565" target="_blank" rel="noopener noreferrer">WhatsApp</a>
           </div>
         </div>
       </div>

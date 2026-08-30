@@ -155,6 +155,15 @@
   color: #111111;
 }
 
+.navbar-brand img {
+  filter: invert(1);
+  transition: filter 0.4s ease;
+}
+
+.navbar.scrolled .navbar-brand img {
+  filter: none;
+}
+
 .navbar-links {
   display: flex;
   align-items: center;

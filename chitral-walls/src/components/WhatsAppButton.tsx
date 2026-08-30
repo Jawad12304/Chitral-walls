@@ -1,8 +1,8 @@
 import React from 'react';
 
 const WhatsAppButton: React.FC = () => {
-  const phoneNumber = '923001234567';
-  const message = "Hello! I'm interested in your wall transformation services.";
+  const phoneNumber = '923400178565';
+  const message = "Hello! I'm interested in your services.";
   const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
 
   return (

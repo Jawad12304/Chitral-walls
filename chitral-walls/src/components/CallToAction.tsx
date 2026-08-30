@@ -14,7 +14,7 @@ const CallToAction: React.FC = () => {
         </p>
         <div className="cta-buttons">
           <a
-            href="https://wa.me/923001234567?text=Hello!%20I'm%20interested%20in%20your%20wall%20transformation%20services."
+            href="https://wa.me/923400178565?text=Hello!%20I'm%20interested%20in%20your%20wall%20transformation%20services."
             target="_blank"
             rel="noopener noreferrer"
             className="btn-primary"
